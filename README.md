@@ -8,6 +8,7 @@
 - [Arjun](https://github.com/s0md3v/Arjun): HTTP Parameter Discovery Suite. [vid](https://www.youtube.com/watch?v=wRPxbz_Ht3k)
 - [Gospider](https://github.com/jaeles-project/gospider): Fast web crawling, Brute force and parse sitemap.xml [vid](https://www.youtube.com/watch?v=MD38BK5YMTc)
 - https://github.com/OJ/gobuster Directory/File, DNS and VHost busting
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 - https://github.com/projectdiscovery/nuclei
 - nmap kali
 - https://github.com/LandGrey/pydictor
